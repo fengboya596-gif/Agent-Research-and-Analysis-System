@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+httpx
+python-json-logger
+pdfplumber
+camelot-py[cv]
+pytest
+playwright
+akshare
+pandas
